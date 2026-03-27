@@ -1,0 +1,21 @@
+{
+  "name": "prompts-demo",
+  "version": "1.0.0",
+  "private": false,
+  "scripts": {
+    "first": "ts-node src/first-template.ts",
+    "advanced": "ts-node src/templates-advanced.ts",
+    "registry": "ts-node src/registry-demo.ts",
+    "file-store": "ts-node src/file-store.ts",
+    "includes": "ts-node src/includes.ts",
+    "strict": "ts-node src/strict-mode.ts"
+  },
+  "dependencies": {
+    "@hazeljs/prompts": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
